@@ -136,6 +136,7 @@ local function build(bg)
 
     String = { ctermfg = p.cyan },
     ["@string"] = { link = "String" },
+    ["@property.yaml"] = { ctermfg = strong },
 
     Number = { ctermfg = p.magenta },
     ["@number"] = { link = "Number" },
