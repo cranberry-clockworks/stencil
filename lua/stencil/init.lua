@@ -27,6 +27,8 @@ local function build(bg)
 
   return {
     LineNr = { ctermfg = p.bright_black },
+    LineNrAbove = { ctermfg = ghost },
+    LineNrBelow = { ctermfg = ghost },
     NonText = { ctermfg = ghost },
     Whitespace = { ctermfg = ghost },
     SignColumn = { ctermfg = p.bright_black },
